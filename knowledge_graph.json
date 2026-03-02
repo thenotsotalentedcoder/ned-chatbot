@@ -1,0 +1,391 @@
+{
+  "nodes": [
+    {
+      "id": "BCIT",
+      "concept": "BCIT",
+      "category": "program",
+      "weight": 1.0,
+      "metadata": {
+        "full_name": "Computer Science"
+      }
+    },
+    {
+      "id": "SE",
+      "concept": "SE",
+      "category": "program",
+      "weight": 1.0,
+      "metadata": {
+        "full_name": "Software Engineering"
+      }
+    },
+    {
+      "id": "CIS",
+      "concept": "CIS",
+      "category": "program",
+      "weight": 1.0,
+      "metadata": {
+        "full_name": "Computer Engineering"
+      }
+    },
+    {
+      "id": "theory",
+      "concept": "theoretical learning",
+      "category": "practical",
+      "weight": 0.8,
+      "metadata": {
+        "importance": "high"
+      }
+    },
+    {
+      "id": "practical",
+      "concept": "hands-on learning",
+      "category": "practical",
+      "weight": 0.9,
+      "metadata": {
+        "importance": "high"
+      }
+    },
+    {
+      "id": "curriculum",
+      "concept": "course structure",
+      "category": "practical",
+      "weight": 0.7,
+      "metadata": {
+        "scope": "broad"
+      }
+    },
+    {
+      "id": "labs",
+      "concept": "laboratory work",
+      "category": "practical",
+      "weight": 0.8,
+      "metadata": {
+        "hands_on": true
+      }
+    },
+    {
+      "id": "career_prospects",
+      "concept": "job opportunities",
+      "category": "career",
+      "weight": 0.9,
+      "metadata": {
+        "priority": "high"
+      }
+    },
+    {
+      "id": "salary",
+      "concept": "compensation",
+      "category": "career",
+      "weight": 0.8,
+      "metadata": {
+        "measurable": true
+      }
+    },
+    {
+      "id": "job_market",
+      "concept": "employment market",
+      "category": "career",
+      "weight": 0.7,
+      "metadata": {
+        "dynamic": true
+      }
+    },
+    {
+      "id": "companies",
+      "concept": "employers",
+      "category": "career",
+      "weight": 0.8,
+      "metadata": {
+        "specific": true
+      }
+    },
+    {
+      "id": "software_dev",
+      "concept": "software development",
+      "category": "career",
+      "weight": 0.9,
+      "metadata": {
+        "role_type": "technical"
+      }
+    },
+    {
+      "id": "data_science",
+      "concept": "data science",
+      "category": "career",
+      "weight": 0.8,
+      "metadata": {
+        "role_type": "analytical"
+      }
+    },
+    {
+      "id": "anxiety",
+      "concept": "student anxiety",
+      "category": "emotional",
+      "weight": 0.7,
+      "metadata": {
+        "negative": true
+      }
+    },
+    {
+      "id": "worry",
+      "concept": "concerns",
+      "category": "emotional",
+      "weight": 0.6,
+      "metadata": {
+        "negative": true
+      }
+    },
+    {
+      "id": "confidence",
+      "concept": "self-assurance",
+      "category": "emotional",
+      "weight": 0.8,
+      "metadata": {
+        "positive": true
+      }
+    },
+    {
+      "id": "confusion",
+      "concept": "uncertainty",
+      "category": "emotional",
+      "weight": 0.5,
+      "metadata": {
+        "neutral": true
+      }
+    },
+    {
+      "id": "theory_myth",
+      "concept": "theoretical only myth",
+      "category": "emotional",
+      "weight": 0.6,
+      "metadata": {
+        "misconception": true
+      }
+    },
+    {
+      "id": "job_readiness",
+      "concept": "industry preparation",
+      "category": "career",
+      "weight": 0.9,
+      "metadata": {
+        "outcome": true
+      }
+    },
+    {
+      "id": "admissions",
+      "concept": "admission process",
+      "category": "practical",
+      "weight": 0.8,
+      "metadata": {
+        "process": true
+      }
+    },
+    {
+      "id": "merit",
+      "concept": "merit requirements",
+      "category": "practical",
+      "weight": 0.7,
+      "metadata": {
+        "quantitative": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "BCIT",
+      "target": "theory",
+      "relationship_type": "hierarchical",
+      "strength": 0.8,
+      "bidirectional": true
+    },
+    {
+      "source": "BCIT",
+      "target": "practical",
+      "relationship_type": "hierarchical",
+      "strength": 0.7,
+      "bidirectional": true
+    },
+    {
+      "source": "BCIT",
+      "target": "career_prospects",
+      "relationship_type": "causal",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "BCIT",
+      "target": "software_dev",
+      "relationship_type": "causal",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "BCIT",
+      "target": "data_science",
+      "relationship_type": "causal",
+      "strength": 0.7,
+      "bidirectional": false
+    },
+    {
+      "source": "BCIT",
+      "target": "theory_myth",
+      "relationship_type": "comparative",
+      "strength": 0.9,
+      "bidirectional": false
+    },
+    {
+      "source": "BCIT",
+      "target": "SE",
+      "relationship_type": "comparative",
+      "strength": 0.9,
+      "bidirectional": true
+    },
+    {
+      "source": "BCIT",
+      "target": "CIS",
+      "relationship_type": "comparative",
+      "strength": 0.8,
+      "bidirectional": true
+    },
+    {
+      "source": "BCIT",
+      "target": "admissions",
+      "relationship_type": "hierarchical",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "SE",
+      "target": "practical",
+      "relationship_type": "hierarchical",
+      "strength": 0.9,
+      "bidirectional": true
+    },
+    {
+      "source": "SE",
+      "target": "career_prospects",
+      "relationship_type": "causal",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "SE",
+      "target": "software_dev",
+      "relationship_type": "causal",
+      "strength": 0.9,
+      "bidirectional": false
+    },
+    {
+      "source": "SE",
+      "target": "CIS",
+      "relationship_type": "comparative",
+      "strength": 0.7,
+      "bidirectional": true
+    },
+    {
+      "source": "SE",
+      "target": "admissions",
+      "relationship_type": "hierarchical",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "CIS",
+      "target": "practical",
+      "relationship_type": "hierarchical",
+      "strength": 0.8,
+      "bidirectional": true
+    },
+    {
+      "source": "CIS",
+      "target": "career_prospects",
+      "relationship_type": "causal",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "CIS",
+      "target": "admissions",
+      "relationship_type": "hierarchical",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "theory",
+      "target": "practical",
+      "relationship_type": "causal",
+      "strength": 0.6,
+      "bidirectional": true
+    },
+    {
+      "source": "practical",
+      "target": "job_readiness",
+      "relationship_type": "causal",
+      "strength": 0.9,
+      "bidirectional": false
+    },
+    {
+      "source": "practical",
+      "target": "confidence",
+      "relationship_type": "causal",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "practical",
+      "target": "theory_myth",
+      "relationship_type": "resolves",
+      "strength": 0.9,
+      "bidirectional": false
+    },
+    {
+      "source": "career_prospects",
+      "target": "salary",
+      "relationship_type": "hierarchical",
+      "strength": 0.9,
+      "bidirectional": false
+    },
+    {
+      "source": "career_prospects",
+      "target": "job_market",
+      "relationship_type": "hierarchical",
+      "strength": 0.7,
+      "bidirectional": false
+    },
+    {
+      "source": "career_prospects",
+      "target": "companies",
+      "relationship_type": "hierarchical",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "anxiety",
+      "target": "theory_myth",
+      "relationship_type": "causal",
+      "strength": 0.8,
+      "bidirectional": false
+    },
+    {
+      "source": "anxiety",
+      "target": "worry",
+      "relationship_type": "emotional",
+      "strength": 0.7,
+      "bidirectional": true
+    },
+    {
+      "source": "confidence",
+      "target": "job_readiness",
+      "relationship_type": "causal",
+      "strength": 0.9,
+      "bidirectional": false
+    },
+    {
+      "source": "admissions",
+      "target": "merit",
+      "relationship_type": "hierarchical",
+      "strength": 0.9,
+      "bidirectional": false
+    }
+  ]
+}

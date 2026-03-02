@@ -1,0 +1,159 @@
+version: '1.0'
+last_updated: '2024-08-27'
+by_category:
+  comparisons:
+  - What's the difference between BCIT and SE?
+  - 'Which is better: SE or CIS?'
+  - How does BCIT compare to CIS in job prospects?
+  - 'SE vs BCIT: which has better career opportunities?'
+  - What are the main differences between all three programs?
+  - 'Which program is more practical: BCIT or SE?'
+  - 'CIS vs SE: which is better for software development?'
+  - How do the curricula differ between programs?
+  career_outcomes:
+  - What jobs can I get with a BCIT degree?
+  - What is the salary range for SE graduates?
+  - Which companies hire CIS graduates?
+  - What are the career growth opportunities in SE?
+  - Do BCIT graduates get good jobs?
+  - What is the employment rate for each program?
+  - Can CIS graduates work in software companies?
+  - What are the international job prospects?
+  misconceptions:
+  - Is BCIT too theoretical and not practical?
+  - Is SE limited to only web development?
+  - Is CIS only about hardware and networking?
+  - Are BCIT graduates not industry-ready?
+  - Do SE graduates lack theoretical knowledge?
+  - Is CIS an outdated field?
+  - Can BCIT students not build real applications?
+  student_concerns:
+  - I'm confused about which program to choose
+  - What if I make the wrong choice?
+  - My family wants me to choose BCIT but I prefer SE
+  - I'm worried about job prospects after graduation
+  - How do I know which program suits me?
+  - What if the program is too difficult for me?
+  - I'm stressed about the admission process
+  - Will I be able to handle the coursework?
+  admissions:
+  - What is the merit requirement for BCIT?
+  - How is merit calculated for NED admission?
+  - What are the eligibility criteria?
+  - When is the application deadline?
+  - What documents do I need for admission?
+  - How competitive is the admission process?
+  - What is the fee structure?
+  - Are there any reserved seats?
+  departments:
+  - What facilities does the BCIT department have?
+  - Who are the faculty members in SE?
+  - What labs are available for CIS students?
+  - What is the learning environment like?
+  - How many students are in each program?
+  - What research opportunities are available?
+  - Are there student organizations in the department?
+  academics:
+  - What courses are taught in the 1st year of BSCS?
+  - Show me the 2nd year course structure for BSCS
+  - What electives are available in Cybersecurity specialization?
+  - Which specializations exist in BCIT?
+  csit_academics:
+    - What courses are offered in the 3rd year of CSIT?
+    - List all CSIT core courses.
+    - What is the CSIT curriculum structure?
+    - Which electives are available in CSIT?
+  cis_academics:
+    - What courses are taught in the 2nd year of CIS?
+    - Show me the CIS course structure for final year.
+    - What are the CIS department electives?
+    - Which specializations are available in CIS?
+  se_academics:
+    - What courses are included in the 4th year of SE?
+    - List all SE core courses.
+    - What is the SE curriculum structure?
+    - Which electives are available in SE?
+  - What are the final year project requirements?
+  - Can you list all 4 years of Gaming and Animation specialization courses?
+  - Do programs share any common courses in early years?
+  - What is the course structure for each specialization?
+by_department:
+  BCIT:
+  - Is BCIT worth it?
+  - What makes BCIT different?
+  - BCIT job prospects?
+  - Is BCIT too theoretical?
+  - BCIT vs other programs?
+  - BCIT curriculum details?
+  - BCIT graduate success stories?
+  SE:
+  - Why choose Software Engineering?
+  - SE career opportunities?
+  - Is SE practical enough?
+  - SE vs Computer Science?
+  - SE industry connections?
+  - SE project work?
+  - SE graduate placement?
+  CIS:
+  - What is Computer Engineering about?
+  - CIS hardware vs software focus?
+  - CIS job market?
+  - Is CIS still relevant?
+  - CIS vs other engineering fields?
+  - CIS practical applications?
+  - CIS career growth?
+by_emotional_tone:
+  worried:
+  - I'm worried I'll choose the wrong program
+  - What if I can't handle the coursework?
+  - Will I get a job after graduation?
+  - Is the job market competitive?
+  - What if my program becomes outdated?
+  confused:
+  - I don't understand the differences between programs
+  - All programs seem similar to me
+  - How do I decide which one to choose?
+  - Which program is right for me?
+  - I'm torn between two programs
+  curious:
+  - Can you tell me more about program X?
+  - What are the detailed curriculum differences?
+  - What specific skills will I learn?
+  - What are the research opportunities?
+  - How is the faculty in each department?
+  confident:
+  - I want to choose X, am I making the right decision?
+  - I'm interested in Y career, which program is best?
+  - I have strong math background, which program suits me?
+  - I want to work in tech industry, help me choose
+intent_mapping:
+  comparison:
+  - vs
+  - compare
+  - difference
+  - better
+  - which
+  career_inquiry:
+  - job
+  - career
+  - salary
+  - employment
+  - work
+  - company
+  admission_question:
+  - merit
+  - admission
+  - eligibility
+  - requirement
+  - apply
+  general:
+  - what is
+  - tell me about
+  - explain
+  - overview
+  concern:
+  - worried
+  - confused
+  - stressed
+  - anxious
+  - help me decide

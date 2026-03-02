@@ -1,0 +1,30 @@
+# Core AI/ML Dependencies
+google-genai
+sentence-transformers
+faiss-cpu
+
+# LangChain Ecosystem
+langchain
+langchain-community
+
+# Graph & Network
+networkx
+
+# Data Processing
+pyyaml
+pydantic
+python-dotenv
+
+# Web Framework
+fastapi
+uvicorn
+
+# Database
+chromadb
+
+# Utilities
+numpy
+pandas
+tqdm
+colorama
+rapidfuzz

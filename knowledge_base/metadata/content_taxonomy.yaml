@@ -1,0 +1,135 @@
+version: '1.0'
+last_updated: '2024-08-27'
+categories:
+  comparisons:
+    description: Direct comparisons between NED CS programs
+    subcategories:
+    - curriculum
+    - career_paths
+    - practical_focus
+    - difficulty
+    typical_questions:
+    - What is the difference between X and Y?
+    - Which program is better for career goal Z?
+    - How do X and Y compare in terms of job prospects?
+    content_guidelines: Objective, fact-based comparisons with specific examples and
+      data
+  academics:
+    description: Course structures, syllabi, and academic progression by year and specialization
+  subcategories:
+  - CSIT_academics: Course structures and syllabi for the CSIT department
+  - CIS_academics: Course structures and syllabi for the CIS department
+  - SE_academics: Course structures and syllabi for the Software Engineering department
+  - program_structure
+  - core_courses
+  - electives
+  - specializations
+    typical_questions:
+    - What courses are included in the 1st year of program X?
+    - Which specializations are available in program Y?
+    - What is the course structure for the final year?
+    - How do electives differ across specializations?
+    content_guidelines: Clear breakdown by year, semester, and specialization. Include course names, codes, and descriptions.
+  career_outcomes:
+    description: Employment statistics, salary data, and career trajectories
+    subcategories:
+    - job_roles
+    - salary
+    - companies
+    - growth_paths
+    typical_questions:
+    - What jobs can I get with degree X?
+    - What is the salary range for program Y?
+    - Which companies hire from program Z?
+    content_guidelines: Include specific data, salary ranges, company names, and success
+      stories
+  misconceptions:
+    description: Addressing common myths and misunderstandings about programs
+    subcategories:
+    - myths
+    - stereotypes
+    - outdated_info
+    typical_questions:
+    - Is it true that program X is only theoretical?
+    - Are graduates of program Y unemployable?
+    content_guidelines: 'Structure: Myth → Origin → Reality → Evidence'
+  student_concerns:
+    description: Emotional support and guidance for common student worries
+    subcategories:
+    - anxiety
+    - family_pressure
+    - uncertainty
+    - regret
+    typical_questions:
+    - What if I choose the wrong program?
+    - My family wants me to choose X but I prefer Y
+    - I am not sure which program suits me
+    content_guidelines: Empathetic tone, practical advice, reassurance with facts
+  admissions:
+    description: Merit calculation, eligibility, and application process information
+    subcategories:
+    - merit_data
+    - eligibility
+    - process
+    - requirements
+    typical_questions:
+    - What is the merit requirement for program X?
+    - How is merit calculated?
+    - When is the application deadline?
+    content_guidelines: Precise factual information, current year data, step-by-step
+      processes
+  departments:
+    description: Detailed information about each department
+    subcategories:
+    - faculty
+    - facilities
+    - curriculum
+    - environment
+    typical_questions:
+    - What facilities does department X have?
+    - Who are the faculty members in program Y?
+    - What is the learning environment like?
+    content_guidelines: Comprehensive overview, faculty profiles, facility details
+departments:
+  BCIT:
+    full_name: Bachelor of Computer and Information Technology
+    common_names:
+    - Computer Science
+    - CS
+    - BCIT
+    description: Broad-based computer science program with strong theoretical foundations
+  SE:
+    full_name: Software Engineering
+    common_names:
+    - Software Engineering
+    - SE
+    - SoftEng
+    description: Industry-focused program emphasizing software development practices
+  CIS:
+    full_name: Computer Information Systems
+    common_names:
+    - Computer Engineering
+    - CIS
+    - CE
+    description: Hardware-software integration program with systems focus
+common_topics:
+- curriculum
+- career_prospects
+- salary
+- job_market
+- difficulty
+- practical_work
+- theory
+- programming
+- industry_readiness
+- faculty
+- facilities
+- admission_requirements
+- merit
+emotional_contexts:
+  worried: Student expressing concern or anxiety
+  curious: Student seeking detailed information
+  confused: Student unable to decide or understand differences
+  confident: Student with clear preferences seeking validation
+  neutral: Factual inquiry without emotional undertone
+  frustrated: Student experiencing decision-making difficulties
